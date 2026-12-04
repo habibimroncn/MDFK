@@ -604,10 +604,10 @@ fn App() -> impl IntoView {
                 <h3 class="myexp">"I'm a wordpress developer & front-end web developer with 4+ years of experience"</h3>
             </div>
             <div class="checkmyproject" id="cmp" on:click=on_cmp_click>
-                <h3 style="font-family: Handjet, sans-serif; font-size: 18px; font-weight: 600; color: #494949; text-align: center; cursor: pointer;">
+                <div style="font-family: Handjet, sans-serif; font-size: 18px; font-weight: 600; color: #494949; text-align: center; cursor: pointer;">
                     <span class="checkmyproject-text">"Click to see my projects! "</span>
                     <span><i class="fa-solid fa-chevron-down"></i></span>
-                </h3>
+                </div>
             </div>
         </section>
 
